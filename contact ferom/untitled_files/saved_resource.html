@@ -1,0 +1,67 @@
+
+<!-- saved from url=(0077)https://c-97689716320261224-01a29c44-dbaa-7528-90f4-f528ceb9f648.codepen.dev/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body><div class="container">
+
+  <h1>Contact Us</h1>
+
+  <div id="successMessage" hidden="">
+    <h3>✓ Message Sent!</h3>
+    <p>Thanks for completing the form. We'll be in touch soon!</p>
+  </div>
+
+  <form id="contactForm">
+
+    <div class="row">
+      <div class="field">
+        <label for="firstName">First Name *</label>
+        <input type="text" id="firstName" required="">
+      </div>
+
+      <div class="field">
+        <label for="lastName">Last Name *</label>
+        <input type="text" id="lastName" required="">
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="email">Email Address *</label>
+      <input type="email" id="email" required="">
+    </div>
+
+    <div class="field">
+      <label>Query Type *</label>
+
+      <div class="radio-row">
+        <label>
+          <input type="radio" name="queryType" required="">
+          General Enquiry
+        </label>
+
+        <label>
+          <input type="radio" name="queryType">
+          Support Request
+        </label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="message">Message *</label>
+      <textarea id="message" required=""></textarea>
+    </div>
+
+    <div class="consent">
+      <input type="checkbox" id="consent" required="">
+      <label for="consent">
+        I consent to being contacted by the team. *
+      </label>
+    </div>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+  <footer>Created by Yolçu Əkbərov</footer>
+
+</div>
+
+<script id="codepen-helper" src="./index.js.download"></script></body></html>

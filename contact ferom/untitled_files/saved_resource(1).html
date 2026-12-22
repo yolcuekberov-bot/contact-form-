@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)https://codepen.io/login/modal/?context=modal -->
+<html lang="en" class="pc chrome159 js"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="lnMHeB4z69Gzs2ClR_MyZxakVcAywgXRqW9KaAupfp7CLxTAPLKj89FFqOezTuHgMST11EtAGI4vUzXeAOH-SQ">
+
+  <title>CodePen Login</title>
+
+  
+
+<style type="text/css">@font-face {font-family:'Lato';font-style:normal;font-weight:400;src:url(/cf-fonts/s/lato/5.2.7/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Lato';font-style:normal;font-weight:400;src:url(/cf-fonts/s/lato/5.2.7/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Lato';font-style:normal;font-weight:700;src:url(/cf-fonts/s/lato/5.2.7/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Lato';font-style:normal;font-weight:700;src:url(/cf-fonts/s/lato/5.2.7/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Lato';font-style:normal;font-weight:900;src:url(/cf-fonts/s/lato/5.2.7/latin/900/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Lato';font-style:normal;font-weight:900;src:url(/cf-fonts/s/lato/5.2.7/latin-ext/900/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Lato';font-style:italic;font-weight:400;src:url(/cf-fonts/s/lato/5.2.7/latin-ext/400/italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Lato';font-style:italic;font-weight:400;src:url(/cf-fonts/s/lato/5.2.7/latin/400/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Lato';font-style:italic;font-weight:700;src:url(/cf-fonts/s/lato/5.2.7/latin-ext/700/italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Lato';font-style:italic;font-weight:700;src:url(/cf-fonts/s/lato/5.2.7/latin/700/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Lato';font-style:italic;font-weight:900;src:url(/cf-fonts/s/lato/5.2.7/latin-ext/900/italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Lato';font-style:italic;font-weight:900;src:url(/cf-fonts/s/lato/5.2.7/latin/900/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}</style>
+  <meta name="google-adsense-account" content="ca-pub-5381196231596750">
+
+  <link rel="stylesheet" href="./global-63da4c4ad01d01400e585124991634e7254ba3a66b63e17105557887987cee28.css" media="all">
+  <link rel="stylesheet" href="./everypage-4791f509.css">
+  <script src="./runtime-6274c1387ed39646764c.js.download"></script>
+  <link rel="stylesheet" href="./page-c394bcd81b0ee90b7666672c5bddf706c024f9a89c230d1e7307539b5abe74af.css" media="all">
+
+  
+
+  <link rel="stylesheet" href="./form-efd50c87acc7a36c667a0d724a9d764652520593db18a9643e6a1daeda771161.css">
+
+    <link rel="stylesheet" href="./login-isolated-iframe-b16dea8d4cd9e5580d59f50523d5a4f62b8faf24579cb0cb83f8e2760569b23c.css">
+
+
+
+  
+
+    <link rel="apple-touch-icon" type="image/png" href="https://cpwebassets.codepen.io/assets/favicon/apple-touch-icon-5ae1a0698dcc2402e9712f7d01ed509a57814f994c660df9f7a952f3060705ee.png">
+
+    <meta name="apple-mobile-web-app-title" content="CodePen">
+
+    <link rel="icon" type="image/x-icon" href="https://cpwebassets.codepen.io/assets/favicon/favicon-aec34940fbc1a6e787974dcd360f2c6b63348d4b1f4e06c77743096d55480f33.ico">
+
+    <link rel="mask-icon" type="image/x-icon" href="https://cpwebassets.codepen.io/assets/favicon/logo-pin-b4b4269c16397ad2f0f7a01bcdf513a1994f4c94b8af2f191c09eb0d601762b1.svg" color="#111">
+
+
+
+<style id="_goober"> @keyframes go2085173946{from{transform:scale(0) rotate(45deg);opacity:0;}to{transform:scale(1) rotate(45deg);opacity:1;}}@keyframes go2637008744{from{transform:scale(0);opacity:0;}to{transform:scale(1);opacity:1;}}@keyframes go3682797858{from{transform:scale(0) rotate(90deg);opacity:0;}to{transform:scale(1) rotate(90deg);opacity:1;}}@keyframes go3841015853{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}@keyframes go4291331346{0%{height:0;width:0;opacity:0;}40%{height:0;width:6px;opacity:1;}100%{opacity:1;height:10px;}}@keyframes go1824168254{from{transform:scale(0.6);opacity:0.4;}to{transform:scale(1);opacity:1;}}.go318030988{z-index:9999;}.go318030988 > *{pointer-events:auto;}</style></head>
+
+<body class="body-login
+  logged-out
+  
+
+
+    not-team
+" data-sidebar-collapsed="false" data-mobile-nav-open="false">
+  <div id="react-layout"><div class="PageLayout-module_root-dDWAI"><header class="main-sidebar Sidebar-module_root-_YdMF PageLayout-module_sidebar-CMuJT"><div class="Sidebar-module_inner-cg54e"><div class="Logo-module_root-OHhen Sidebar-module_logo-_qCau" data-component="Logo" data-test-id="logo"><a href="https://codepen.io/" class="Logo-module_small-JqNQR"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><path d="M100 34.2c-.4-2.6-3.3-4-5.3-5.3-3.6-2.4-7.1-4.7-10.7-7.1-8.5-5.7-17.1-11.4-25.6-17.1-2-1.3-4-2.7-6-4-1.4-1-3.3-1-4.8 0-5.7 3.8-11.5 7.7-17.2 11.5L5.2 29C3 30.4.1 31.8 0 34.8c-.1 3.3 0 6.7 0 10v16c0 2.9-.6 6.3 2.1 8.1 6.4 4.4 12.9 8.6 19.4 12.9 8 5.3 16 10.7 24 16 2.2 1.5 4.4 3.1 7.1 1.3 2.3-1.5 4.5-3 6.8-4.5 8.9-5.9 17.8-11.9 26.7-17.8l9.9-6.6c.6-.4 1.3-.8 1.9-1.3 1.4-1 2-2.4 2-4.1V37.3c.1-1.1.2-2.1.1-3.1 0-.1 0 .2 0 0M54.3 12.3 88 34.8 73 44.9 54.3 32.4zm-8.6 0v20L27.1 44.8 12 34.8zM8.6 42.8 19.3 50 8.6 57.2zm37.1 44.9L12 65.2l15-10.1 18.6 12.5v20.1zM50 60.2 34.8 50 50 39.8 65.2 50zm4.3 27.5v-20l18.6-12.5 15 10.1zm37.1-30.5L80.7 50l10.8-7.2z"></path></svg><span class="ScreenReaderText-module_root-KZAYJ">CodePen Home</span></a><a href="https://codepen.io/" class="Logo-module_large-wvq75"><svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" viewBox="0 0 138 26" aria-hidden="true"><path d="M15 8a7 7 0 1 0 0 10m7-8.7L33 2l11 7.3v7.4L33 24l-11-7.3zm0 0 11 7.4 11-7.4m0 7.4L33 9.3l-11 7.4M33 2v7.3m0 7.4V24M52 6h5a7 7 0 0 1 0 14h-5zm28 0h-9v14h9m-9-7h6m11 1h6a4 4 0 0 0 0-8h-6v14m26-14h-9v14h9m-9-7h6m11 7V6l11 14V6"></path></svg><span class="ScreenReaderText-module_root-KZAYJ">CodePen Home</span></a></div><div class="SidebarToggle-module_toggleDesktop-ykyPu"><button class="SidebarToggle-module_toggle-ZtI1C" aria-expanded="true" data-collapsed="false" data-test-id="collapse-button" title="Toggle Navigation"><div class="SidebarToggle-module_icon-bvCQu" aria-hidden="true"><span></span><svg xmlns="http://www.w3.org/2000/svg" viewBox="-122.9 121.1 105.9 61.9" width="20" height="20"><path d="m-63.2 180.3 43.5-43.5c1.7-1.7 2.7-4 2.7-6.5s-1-4.8-2.7-6.5-4-2.7-6.5-2.7-4.8 1-6.5 2.7L-69.9 161l-37.2-37.2c-1.7-1.7-4-2.7-6.5-2.7s-4.8 1-6.5 2.6c-1.9 1.8-2.8 4.2-2.8 6.6 0 2.3.9 4.6 2.6 6.5 11.4 11.5 41 41.2 43 43.3l.2.2c3.6 3.6 10.3 3.6 13.9 0"></path></svg></div><span class="ScreenReaderText-module_root-KZAYJ">Navigation Menu Toggle</span></button><div class="SidebarToggle-module_openBar-Qfn2s" data-collapsed="false"></div></div><div class="SidebarToggle-module_toggleMobile-P2DYG"><button class="SidebarToggle-module_toggle-ZtI1C" aria-expanded="false" data-collapsed="true" data-test-id="collapse-button" title="Toggle Navigation"><div class="SidebarToggle-module_icon-bvCQu" aria-hidden="true"><span></span><svg xmlns="http://www.w3.org/2000/svg" viewBox="-122.9 121.1 105.9 61.9" width="20" height="20"><path d="m-63.2 180.3 43.5-43.5c1.7-1.7 2.7-4 2.7-6.5s-1-4.8-2.7-6.5-4-2.7-6.5-2.7-4.8 1-6.5 2.7L-69.9 161l-37.2-37.2c-1.7-1.7-4-2.7-6.5-2.7s-4.8 1-6.5 2.6c-1.9 1.8-2.8 4.2-2.8 6.6 0 2.3.9 4.6 2.6 6.5 11.4 11.5 41 41.2 43 43.3l.2.2c3.6 3.6 10.3 3.6 13.9 0"></path></svg></div><span class="ScreenReaderText-module_root-KZAYJ">Navigation Menu Toggle</span></button></div><nav class="navigation-wrap Sidebar-module_navigationWrap-EegHH" role="navigation"><div class="SidebarCreate-module_root-Cjv8W"><span class="ButtonGradient-module_root-t4OsS SidebarCreate-module_createButton-YXo12"><a data-button="true" href="https://codepen.io/editor/team/codepen/pen/019f677a-1700-70eb-8513-f695fb3c3570?tour=welcome" class="Button-module_root-c9HRz"><span>Try The Editor</span></a></span><h2 class="SidebarHeading-module_root-B1_ZJ SidebarCreate-module_anonHeading-IuTaC">Code, Deploy &amp; Share</h2></div><div class="SidebarGroup-module_root-W9xYJ"><a class="SidebarLink-module_link-x4HTh" href="https://codepen.io/search/pens?q=">Search Pens</a><a class="SidebarLink-module_link-x4HTh" href="https://codepen.io/challenges">Challenges</a><a class="SidebarLink-module_link-x4HTh" href="https://codepen.io/spark">Spark</a></div><div class="SidebarGroup-module_root-W9xYJ"><a class="SidebarLink-module_link-x4HTh" href="https://codepen.io/pricing">Pricing</a><a class="SidebarLink-module_link-x4HTh" href="https://codepen.io/features/pro?via=sidebar-go-pro" data-test-id="go-pro-sidebar">CodePen <span class="BadgePro-module_root-tTDcn BadgePro-module_svg-BMuag Badge-module_root-h5exd Badge-module_complex-COjq4" title="PRO" data-test-id="pro-badge" style="transform: translateY(2px);"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 16" style="width: 32px; height: 16px;"><rect width="32" height="16" fill="#ffdd40" rx="1.5"></rect><path d="M9.174 5.598c.834 0 1.214.44 1.214 1.113 0 .76-.422 1.113-1.182 1.113h-.56c-.094 0-.105-.011-.105-.11V5.708c0-.1.01-.11.106-.11zm.106 3.67c.76 0 1.404-.188 1.847-.563.56-.452.855-1.135.855-2.016 0-.893-.317-1.61-.887-2.039-.443-.33-.97-.507-1.857-.507H7.106c-.095 0-.106.011-.106.11v7.494c0 .099.01.11.106.11h1.33c.094 0 .105-.011.105-.11v-2.37c0-.099.01-.11.106-.11zM14.375 9.047c0-.077 0-.11.063-.11.053 0 .074.022.116.088l1.953 2.722c.074.099.084.11.18.11h1.635c.064 0 .095 0 .095-.022a.3.3 0 0 0-.053-.088c-.707-.96-1.425-1.885-2.132-2.854a.1.1 0 0 1-.02-.045c0-.022.01-.044.041-.055.95-.286 1.573-1.124 1.573-2.28 0-.96-.454-1.62-1.055-1.973-.539-.32-1.056-.397-1.943-.397H12.94c-.095 0-.105.011-.105.11v7.494c0 .099.02.11.116.11h1.32c.094 0 .105-.011.105-.11zm.654-3.515c.834 0 1.214.418 1.214 1.09 0 .76-.422 1.07-1.182 1.07h-.58c-.096 0-.106-.012-.106-.11v-1.94c0-.1.01-.11.105-.11zM26 8c0-2.182-1.636-4-3.726-4s-3.726 1.818-3.726 4 1.636 4 3.726 4S26 10.182 26 8m-5.837 0c0-1.311.855-2.402 2.111-2.402S24.385 6.688 24.385 8c0 1.311-.855 2.402-2.11 2.402-1.257 0-2.112-1.09-2.112-2.402"></path></svg></span></a></div></nav><div class="SidebarAd-module_root-hjHNQ Sidebar-module_ad-X1ScK"><div id="ads"><script src="./carbon.js.download" async="" id="_carbonads_js"></script><div id="carbonads"><span>
+
+<span class="carbon-wrap">
+	<a href="https://srv.carbonads.net/ads/click/x/GTND4277CAAI623JF6BLYKQUF6SIPKQECYYDLZ3JCAAI5K7UCYAIP2JKCW7IP23LCTSIT277C6SDC5QEFT7IL2JKC6SIL277CKSI6K3EHJNCLSIZ" class="carbon-img" target="_blank" rel="noopener sponsored">
+		<img src="./f3dc6d2c4c4ea6771977d883b7a49937b048390f" alt="ads via Carbon" border="0" height="100" width="130" data-no-statview="no">
+	</a>
+	<a href="https://srv.carbonads.net/ads/click/x/GTND4277CAAI623JF6BLYKQUF6SIPKQECYYDLZ3JCAAI5K7UCYAIP2JKCW7IP23LCTSIT277C6SDC5QEFT7IL2JKC6SIL277CKSI6K3EHJNCLSIZ" class="carbon-text" target="_blank" rel="noopener sponsored">
+		Get the Drop. Weekly front-end tools, tips, and resources.
+Plus a free icon pack to get you started.
+	</a>
+</span>
+<a href="http://carbonads.net/?utm_source=codepenio&amp;utm_medium=ad_via_link&amp;utm_campaign=in_unit&amp;utm_term=carbon" class="carbon-poweredby" target="_blank" rel="noopener sponsored">ads via Carbon</a>
+<div class="carbon-pixels" style="display: none;"><img src="./saved_resource" border="0" height="1" width="1" alt="ads via Carbon" style="display: none;"><img src="./src=15643656" border="0" height="1" width="1" alt="ads via Carbon" style="display: none;"><img src="./spp.pl.download" border="0" height="1" width="1" alt="ads via Carbon" style="display: none;"><img src="./seg" border="0" height="1" width="1" alt="ads via Carbon" style="display: none;"><img src="./px" border="0" height="1" width="1" alt="ads via Carbon" style="display: none;"><img src="./associate-segment" border="0" height="1" width="1" alt="ads via Carbon" style="display: none;"><img src="./cnv" border="0" height="1" width="1" alt="ads via Carbon" style="display: none;"></div></span></div></div></div></div></header><div class="PageLayout-module_header-d11H5 HeaderBar-module_root-jkHmG" data-hide-for-isolated-login-form="true"><div class="SearchExpander-module_search-eI4cL" data-open="false"><div class="SearchForm-module_root-hb6xW"><form class="SearchForm-module_searchForm-ekbfz" aria-labelledby="search-title" data-test-id="search-form" action="https://codepen.io/search"><div class="SearchForm-module_searchInputWrap-pUvw0"><label class="SearchForm-module_searchInputLabel-YSkKY"><span id="search-title" class="ScreenReaderText-module_root-KZAYJ">Search</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56.7 56.7" class="SearchForm-module_iconMag-wGw6g"><path d="M42.8 7.3C33-2.4 17.1-2.4 7.3 7.3c-9.8 9.8-9.8 25.7 0 35.5 8.7 8.7 22.2 9.7 32 2.9l9.6 9.6c1.8 1.8 4.7 1.8 6.4 0 1.8-1.8 1.8-4.7 0-6.4l-9.6-9.6c6.8-9.8 5.8-23.3-2.9-32m-6.2 29.3c-6.4 6.4-16.7 6.4-23.1 0s-6.4-16.7 0-23.1 16.7-6.4 23.1 0 6.4 16.8 0 23.1"></path></svg><input autocomplete="off" class="SearchForm-module_searchInput-w8yRk" data-test-id="search-input" placeholder="Search CodePen..." type="search" value="" name="q"></label><button class="ButtonSimple-module_root-RlNhA ContentToggle-module_toggleButton-GdZyA SearchForm-module_searchHelpToggle-OMKom" type="button" title="Search Help" aria-haspopup="menu" aria-controls="_r_0_" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" viewBox="0 0 12 12" width="10" height="10" class="ContentToggle-module_toggleIcon-vkvwN"><path d="M6 12A6 6 0 1 0 6 0a6 6 0 0 0 0 12m.793-10.129a.72.72 0 0 0-.583-.264.82.82 0 0 0-.594.264.96.96 0 0 0-.286.649.92.92 0 0 0 .21.638.78.78 0 0 0 .604.253.8.8 0 0 0 .605-.253.95.95 0 0 0 .253-.638.87.87 0 0 0-.209-.649m-.176 2.86q-.219-.352-.792-.352-.374 0-.67.176-.287.176-.507.451a2.6 2.6 0 0 0-.34.561 2.5 2.5 0 0 0-.177.528l.594.176q.143-.495.275-.682t.253-.187q.066 0 .121.055.055.044.055.231 0 .264-.055.671-.054.396-.132.858a52 52 0 0 0-.12.902 6 6 0 0 0-.056.759q0 .583.22.913.231.33.836.33.375 0 .66-.176.297-.176.506-.44.21-.275.33-.572.132-.297.176-.528L7.2 8.229q-.143.495-.275.682t-.264.187q-.054 0-.11-.055-.054-.056-.055-.231 0-.187.055-.594l.121-.902q.066-.495.121-.946t.055-.715q0-.583-.23-.924z"></path></svg></button><span class="ContentToggle-module_flyoutAnchor-mBJx6" data-anchor="--anchor-_r_1_" style="anchor-name: --anchor-_r_1_;"></span></div></form></div><div class="SearchExpander-module_searchExpander-jqp87" data-open="false"><div class="SearchExpanderTypeLinks-module_searchFilters-wx2L1"><a data-search-type="Pens" data-active="true" href="https://codepen.io/search/pens" data-button="true" data-size="mini" class="Button-module_root-c9HRz SearchExpanderTypeLinks-module_filter-SdYAk type-pens"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M0 9.002C0 8.45.455 8 .992 8h18.016c.548 0 .992.456.992 1.002v9.996c0 .553-.455 1.002-.992 1.002H.992C.444 20 0 19.544 0 18.998zm0-8C0 .45.451 0 .99 0h4.02A.99.99 0 0 1 6 1.003v4.994C6 6.551 5.549 7 5.01 7H.99A.99.99 0 0 1 0 5.997zm7 0C7 .45 7.451 0 7.99 0h4.02A.99.99 0 0 1 13 1.003v4.994C13 6.551 12.549 7 12.01 7H7.99A.99.99 0 0 1 7 5.997zm7 0C14 .45 14.451 0 14.99 0h4.02A.99.99 0 0 1 20 1.003v4.994C20 6.551 19.549 7 19.01 7h-4.02A.99.99 0 0 1 14 5.997z"></path></svg>Pens</a><a data-search-type="Collections" data-active="false" href="https://codepen.io/search/collections" data-button="true" data-size="mini" class="Button-module_root-c9HRz SearchExpanderTypeLinks-module_filter-SdYAk type-collections"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><rect width="9.64" height="9.64" y="10.36" rx="1"></rect><rect width="9.64" height="9.64" x="10.36" y="10.36" rx="1"></rect><rect width="9.64" height="9.64" rx="1"></rect><rect width="9.64" height="9.64" x="10.36" rx="1"></rect></svg>Collections</a></div></div></div><div class="HeaderBar-module_bookmarksAndAuth-lvqHT"><a data-test-id="signup-button" href="https://codepen.io/accounts/signup/user/free" data-button="true" data-color="green" class="Button-module_root-c9HRz LogInAndSignUpButtons-module_signupButton-slrTF">Sign Up</a></div></div><main class="PageLayout-module_main-lZYmK" id="main"><div>
+      
+      
+
+<div class="login-wrap">
+
+  <header class="login-header">
+    <h1 class="little-big-header">Log In</h1>
+  </header>
+
+  <div class="login-flex-grid flex-grid">
+
+    <div class="login-half left">
+      <div class="module social-auth-errors" id="login-social-auth-errors"></div>
+
+      <div class="login-social-buttons">
+
+  
+
+  <form action="https://codepen.io/auth/google_oauth2" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="58tVVdXMdBV1edk1hievOAOZzA1r83N2LWYnvUsiFUv1EhBthGehpgojl3wkDR0GczyMahJGcKsRu5m7yT7qhQ" autocomplete="off">
+    <button id="login-with-google" type="submit" data-network="Google" class="button social-account-button button-fullwidth" tabindex="1">
+      <svg width="705.6" height="720" viewBox="0 0 186.69 190.5"><g transform="translate(1184.583 765.171)"><path clip-path="none" mask="none" d="M-1089.333-687.239v36.888h51.262c-2.251 11.863-9.006 21.908-19.137 28.662l30.913 23.986c18.011-16.625 28.402-41.044 28.402-70.052 0-6.754-.606-13.249-1.732-19.483z" fill="#4285f4"></path><path clip-path="none" mask="none" d="M-1142.714-651.791l-6.972 5.337-24.679 19.223h0c15.673 31.086 47.796 52.561 85.03 52.561 25.717 0 47.278-8.486 63.038-23.033l-30.913-23.986c-8.486 5.715-19.31 9.179-32.125 9.179-24.765 0-45.806-16.712-53.34-39.226z" fill="#34a853"></path><path clip-path="none" mask="none" d="M-1174.365-712.61c-6.494 12.815-10.217 27.276-10.217 42.689s3.723 29.874 10.217 42.689c0 .086 31.693-24.592 31.693-24.592-1.905-5.715-3.031-11.776-3.031-18.098s1.126-12.383 3.031-18.098z" fill="#fbbc05"></path><path d="M-1089.333-727.244c14.028 0 26.497 4.849 36.455 14.201l27.276-27.276c-16.539-15.413-38.013-24.852-63.731-24.852-37.234 0-69.359 21.388-85.032 52.561l31.692 24.592c7.533-22.514 28.575-39.226 53.34-39.226z" fill="#ea4335" clip-path="none" mask="none"></path></g></svg>
+      Log In with Google
+    </button>
+</form>
+  <form action="https://codepen.io/auth/github" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="AogUJFTUw0BGZPvZQV56sB0z9nYJPMQByWWfk3YibzOOJLHplrwDN8r31wwuAlcRzcGT3NzPjjy1pOKWskKrvA" autocomplete="off">
+    <button id="login-with-github" type="submit" data-network="Github" class="button social-account-button button-fullwidth" tabindex="2">
+      <svg width="98" height="96" viewBox="0 0 100 100"><path fill-rule="evenodd" clip-rule="evenodd" d="M48.854 0C21.839 0 0 22 0 49.217c0 21.756 13.993 40.172 33.405 46.69 2.427.49 3.316-1.059 3.316-2.362 0-1.141-.08-5.052-.08-9.127-13.59 2.934-16.42-5.867-16.42-5.867-2.184-5.704-5.42-7.17-5.42-7.17-4.448-3.015.324-3.015.324-3.015 4.934.326 7.523 5.052 7.523 5.052 4.367 7.496 11.404 5.378 14.235 4.074.404-3.178 1.699-5.378 3.074-6.6-10.839-1.141-22.243-5.378-22.243-24.283 0-5.378 1.94-9.778 5.014-13.2-.485-1.222-2.184-6.275.486-13.038 0 0 4.125-1.304 13.426 5.052a46.97 46.97 0 0 1 12.214-1.63c4.125 0 8.33.571 12.213 1.63 9.302-6.356 13.427-5.052 13.427-5.052 2.67 6.763.97 11.816.485 13.038 3.155 3.422 5.015 7.822 5.015 13.2 0 18.905-11.404 23.06-22.324 24.283 1.78 1.548 3.316 4.481 3.316 9.126 0 6.6-.08 11.897-.08 13.526 0 1.304.89 2.853 3.316 2.364 19.412-6.52 33.405-24.935 33.405-46.691C97.707 22 75.788 0 48.854 0z" fill="#fff"></path></svg>
+      <span>Log In with GitHub</span>
+    </button>
+</form>
+  <details class="social-information" tabindex="4">
+    <summary tabindex="4">
+      How social log in works
+    </summary>
+    <p>
+      If the email address associated with your social account matches the email address of your CodePen account, you'll be logged in. You aren't locked to any particular social account. Questions? <a href="https://codepen.io/support">contact support</a>.
+    </p>
+  </details>
+
+</div>
+
+    </div>
+
+    <div class="login-divider">
+      <div class="bar bar-top"></div>
+      <span class="login-or">OR</span>
+      <div class="bar bar-bottom"></div>
+    </div>
+
+    <div class="login-half right">
+      
+
+
+
+
+
+
+      <div class="login-area">
+
+        <form class="login-form top-label-form" id="login-login-form" action="https://codepen.io/login" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="8q885VbRvUrUhEeEVhTCMkweYKs7YKexsRo3rxFIOv8x8stfVcFedFsZXfpWq6tw4Uc_z8j9jjVcQoCYJryuGw" autocomplete="off">
+
+  <div id="login-email" class="field">
+    <label for="login-email-field">Username or Email</label>
+    <input type="text" name="email" id="login-email-field" value="" required="required" tabindex="5" autofocus="autofocus">
+  </div>
+
+  <div id="login-password" class="field">
+    <label for="login-password-field">Password</label>
+    <input type="password" tabindex="6" name="password" required="" id="login-password-field">
+  </div>
+
+  <div>
+    <input type="hidden" id="login-type" name="login-type" value="fullpage">
+  </div>
+
+  <div id="login-error"></div>
+
+  <div>
+    <button id="log-in-button" class="button green action-button expand-right" tabindex="7">
+      <span class="label">Log In</span>
+      <span class="spinner"></span>
+    </button>
+
+    &nbsp;&nbsp;
+
+    <a href="https://codepen.io/login/modal/?context=modal#0" id="forgot-password-link" class="forgot-password-link" tabindex="8">
+      Forgot Password?
+    </a>
+  </div>
+
+  <div class="field turnstile-field" data-action="login" data-sitekey="0x4AAAAAAEipBMCzQz_qLax-"><div><div><template shadowrootmode="closed"><iframe src="https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/m4a1n/0x4AAAAAAEipBMCzQz_qLax-/auto/fbE/new/normal?lang=auto" allow="cross-origin-isolated; fullscreen; autoplay; keyboard-map; gamepad; xr-spatial-tracking" sandbox="allow-same-origin allow-scripts allow-popups" id="cf-chl-widget-m4a1n" title="Widget containing a Cloudflare security challenge" tabindex="-1" aria-hidden="true" style="border-width: medium; border-style: none; border-color: currentcolor; border-image: none; overflow: hidden; width: 1px; height: 1px; position: fixed; visibility: visible; opacity: 0.01; left: 0px; top: 0px; pointer-events: none; z-index: -1;"></iframe></template></div><input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-m4a1n_response" value="1.azCUmSjlqzgQ0q2vy_6fwDTe_gjrnCNP_qUl1Q3qsvYSGCY1aJMYi3JejCMsvpyUn5qTL4bPkhzTSfc8pg0O6CrezpQdMoCrOL-QaR-lIc4IsDQwrKvSOQBWXkyxQdmIIcQ3FWMKyr8EjyIJadESFpHdRqS9yPO2hBiwl5VlUWE7YEtl6t4ULZUo0WclynFbi2qDg57nwy_JzWatx381sW-EpzpwFCAoPuxcVPj0ZIG6geot7GCSRvKJVO6QoLRisZ1wNI57j36MFoh7O1v_ID3NRuyNB04YTvYnThZFF2ErIcdZQwMa9f78lkTQ-TIdg9HD43n8gDUrV_7BzlKwe5QqADplsUKvR5aPQX0zfZt3-4aLgoI59Iyl9KzDyfs4hJs-fW5fY630SfWadWDujz-aXSyGHY_7Xn-Bnrv3C7AWJ8kNfNFv4M0hzBbp1lGEmlsF6e_iGb1hx3NjIkRqzJ2OgDzX13QCA35NOzb7qLT1Q9yaoYg3ED_j5ArBt657sPgGGJH1KgOeLXcqeKpBMrXCjMioPBcQz41_6KCoBFFJ89VMMt78-9rtspUVVQ11B5LhkEwFEbjEWXzV1hDWIRCL2gSYPyaRBe9QVI8xgfZW5PKlkY87_LEhWG_EPHbfVIgcDbxB66cm2u4oLv11Jg.vIK6QJNGxSppCWs8qDIxsQ.0f045579ee47a13798b4869376df0302e2c99ebe3339bad22e52ff2377ed004b"></div></div>
+
+</form>
+
+        <form class="module login-form top-label-form" id="forgot-password-form" action="https://codepen.io/login/modal/?context=modal#0">
+
+  <h3>Reset Your Password</h3>
+
+  <div class="field">
+    <label for="forgot-email">Username Or Email</label>
+    <input type="text" id="forgot-email" name="forgot-email" placeholder="your@email.com" required="">
+  </div>
+
+  <div class="field">
+    <input id="forgot-email-btn" type="submit" value="Send Password Reset Email" class="button button-medium button-fullwidth">
+  </div>
+
+  <div id="sent-message">
+    <div id="sent-message-message"></div>
+  </div>
+
+</form>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="signup-callout">
+    Need an account? <a href="https://codepen.io/accounts/signup/user/free">Sign up now!</a>
+  </div>
+
+</div>
+
+
+
+  </div></main><footer class="PageLayout-module_footer-mGDSB SiteFooter-module_root-anPS2" id="link-footer" data-hide-for-isolated-login-form="true"><div class="width-wrapper SiteFooter-module_rootInside-fX55G" id="link-footer-width-wrapper"><nav id="link-footer-codepen-links" aria-label="Links about CodePen"><h4>CodePen</h4><a href="https://codepen.io/about">About</a><a href="https://codepen.io/changelog">Changelog</a><a href="https://codepen.io/pricing">Pricing</a><a href="https://blog.codepen.io/">Blog</a><a href="https://blog.codepen.io/docs/">Docs</a><a href="https://codepen.io/support/">Support</a><a href="https://codepen.io/advertise">Advertise</a></nav><nav id="link-footer-for-links" aria-label="CodePen for different uses"><h4>For</h4><a href="https://codepen.io/features/deployment">Website Hosting</a><a href="https://codepen.io/features/ai">AI</a><a href="https://codepen.io/features/privacy">Privacy</a><a href="https://codepen.io/features/embeds">Embeds</a><a href="https://codepen.io/features/asset-hosting">Images</a><a href="https://codepen.io/features/live-view">Live Previews</a></nav><nav id="link-footer-social-links" aria-label="CodePen on Social Media"><h4>Social</h4><a href="https://www.youtube.com/c/CodePenOfficial">YouTube</a><a href="https://x.com/CodePen">𝕏</a><a href="https://bsky.app/profile/codepen.io">Bluesky</a><a href="https://www.instagram.com/codepen/">Instagram</a><a href="https://fosstodon.org/@codepen" rel="me">Mastodon</a><a href="https://discord.gg/V4qkvUtfzv" rel="me">Discord</a></nav><nav id="link-footer-community-links" aria-label="CodePen Community"><h4>Community</h4><a href="https://blog.codepen.io/radio/">Podcast</a><a href="https://codepen.io/spark/">Spark</a><a href="https://codepen.io/challenges/">Challenges</a><a href="https://codepen.io/topics/">Topics</a><a href="https://blog.codepen.io/legal/code-conduct/">Code of Conduct</a></nav><div class="SiteFooter-module_copyright-Hm4vm" id="link-footer-copyright"><div class="Logo-module_root-OHhen SiteFooter-module_footerLogo-lAr2_" data-component="Logo" data-test-id="logo"><a href="https://codepen.io/" class="Logo-module_small-JqNQR"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><path d="M100 34.2c-.4-2.6-3.3-4-5.3-5.3-3.6-2.4-7.1-4.7-10.7-7.1-8.5-5.7-17.1-11.4-25.6-17.1-2-1.3-4-2.7-6-4-1.4-1-3.3-1-4.8 0-5.7 3.8-11.5 7.7-17.2 11.5L5.2 29C3 30.4.1 31.8 0 34.8c-.1 3.3 0 6.7 0 10v16c0 2.9-.6 6.3 2.1 8.1 6.4 4.4 12.9 8.6 19.4 12.9 8 5.3 16 10.7 24 16 2.2 1.5 4.4 3.1 7.1 1.3 2.3-1.5 4.5-3 6.8-4.5 8.9-5.9 17.8-11.9 26.7-17.8l9.9-6.6c.6-.4 1.3-.8 1.9-1.3 1.4-1 2-2.4 2-4.1V37.3c.1-1.1.2-2.1.1-3.1 0-.1 0 .2 0 0M54.3 12.3 88 34.8 73 44.9 54.3 32.4zm-8.6 0v20L27.1 44.8 12 34.8zM8.6 42.8 19.3 50 8.6 57.2zm37.1 44.9L12 65.2l15-10.1 18.6 12.5v20.1zM50 60.2 34.8 50 50 39.8 65.2 50zm4.3 27.5v-20l18.6-12.5 15 10.1zm37.1-30.5L80.7 50l10.8-7.2z"></path></svg><span class="ScreenReaderText-module_root-KZAYJ">CodePen Home</span></a><a href="https://codepen.io/" class="Logo-module_large-wvq75"><svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" viewBox="0 0 138 26" aria-hidden="true"><path d="M15 8a7 7 0 1 0 0 10m7-8.7L33 2l11 7.3v7.4L33 24l-11-7.3zm0 0 11 7.4 11-7.4m0 7.4L33 9.3l-11 7.4M33 2v7.3m0 7.4V24M52 6h5a7 7 0 0 1 0 14h-5zm28 0h-9v14h9m-9-7h6m11 1h6a4 4 0 0 0 0-8h-6v14m26-14h-9v14h9m-9-7h6m11 7V6l11 14V6"></path></svg><span class="ScreenReaderText-module_root-KZAYJ">CodePen Home</span></a></div><p>©2026 CodePen</p><p class="slogan"><em>Demo or it didn't happen.</em></p><p class="SiteFooter-module_links-YMwaq"><a href="https://blog.codepen.io/legal/terms-of-service/">Terms of Service</a> · <a href="https://blog.codepen.io/legal/privacy-policy/">Privacy Policy</a></p></div></div></footer></div></div>
+
+  <div id="popup-overlay" class="overlay popup-overlay"></div>
+  <div id="modal-overlay" class="overlay modal-overlay"></div>
+
+  <noscript>
+
+  <input type="checkbox" class="modal-closing-trick" id="modal-closing-trick">
+
+  <div class="overlay noscript-overlay" style="display: block;"></div>
+
+  <div class="modal modal-message group modal-warning">
+
+    <div class="modal-title">CodePen doesn't work very well without JavaScript.</div>
+
+    <p>We're all for progressive enhancement, but CodePen is a bit unique in that it's all about writing and showing front end code, including JavaScript. It's required to use most of the features of CodePen.</p>
+
+    <p>Need to know how to enable it? <a href="http://enable-javascript.com/" target="_blank" rel="noopener">Go here.</a></p>
+
+    <label class="button button-medium" for="modal-closing-trick">Close this, use anyway.</label>
+
+  </div>
+
+</noscript>
+
+   <textarea id="init-data" style="display:none">{"__browser":{"country":"AZ","device":"unknown_device","mobile":false,"name":"chrome","platform":"pc","version":"159"},"__constants":{},"__CPDATA":{"api_url":"https://api.codepen.io","domain_iframe":"https://cdpn.io","environment":"production","host":"codepen.io","iframe_allow":"accelerometer *; bluetooth *; camera *; clipboard-read *; clipboard-write *; display-capture *; encrypted-media *; geolocation *; gyroscope *; language-detector *; language-model *; local-network-access *; microphone *; midi *; rewriter *; serial *; summarizer *; translator *; web-share *; writer *; xr-spatial-tracking *","iframe_sandbox":"allow-downloads allow-forms allow-modals allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-same-origin allow-scripts allow-top-navigation-by-user-activation"},"__graphql":{"data":{"data":{"sessionUser":{"id":"VoDkNZ","name":"Captain Anonymous","title":"Captain Anonymous","avatar":"https://assets.codepen.io/t-1/user-default-avatar.jpg?format=auto&amp;version=0","currentContext":{"id":"VoDkNZ","title":"Captain Anonymous","name":"Captain Anonymous","avatar":"https://assets.codepen.io/t-1/user-default-avatar.jpg?format=auto&amp;version=0","username":"anon","__typename":"User"},"currentTeamId":null,"username":"anon","admin":false,"anon":true,"pro":false,"verified":false,"editorSettings":{"disableAI":false},"featureFlags":[],"teams":[],"__typename":"User"}}},"url":"https://codepen.io/graphql","api":"cprails","cpeUrl":"https://codepen.io/cpe/graphql"},"__turnstile":{"siteKey":"0x4AAAAAAEipBMCzQz_qLax-"},"__user":{"anon":true,"base_url":"/anon/","cohorts":[],"current_team_hashid":null,"current_team_id":0,"hashid":"VoDkNZ","id":1,"itemType":"user","name":"Captain Anonymous","paid":false,"tier":0,"username":"anon","created_at":null,"email_verified":null,"collections_count":0,"collections_private_count":0,"followers_count":0,"followings_count":0,"pens_count":0,"pens_private_count":0},"__firebase":{"config":{"apiKey":"AIzaSyBgLAe7N_MdFpuVofMkcQLGwwhUu5tuxls","authDomain":"codepen-store-production.firebaseapp.com","databaseURL":"https://codepen-store-production.firebaseio.com","disabled":false,"projectId":"codepen-store-production"},"token":"eyJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImNsYWltcyI6eyJvd25lcklkIjoiVm9Ea05aIiwiYWRtaW4iOmZhbHNlfSwiZXhwIjoxNzk3OTQzMDQxLCJpYXQiOjE3OTc5Mzk0NDEsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLThva3lsQGNvZGVwZW4tc3RvcmUtcHJvZHVjdGlvbi5pYW0uZ3NlcnZpY2VhY2NvdW50LmNvbSIsInN1YiI6ImZpcmViYXNlLWFkbWluc2RrLThva3lsQGNvZGVwZW4tc3RvcmUtcHJvZHVjdGlvbi5pYW0uZ3NlcnZpY2VhY2NvdW50LmNvbSIsInVpZCI6IlZvRGtOWiJ9.GRVSeAxbP2CqVtFuwDqs0gDvwlSpE7-hiph2b1yidvQXTLuXrZnhOlp059VpiG11UarRJp3GljIf1IJMfT02ntcYBaWtEi7xf5w1Pcl_cJClh8hQ4gjeQ7oPmgbYZklXJMO9Hh0QpAj8fmikhXMTMprTXTqXSrNtF0xowtWXyRRLe4NhD2HMdUQfJc2sjiwU5hUA7Kc8k-UhicP_5YtC4PBT00-s9iZQJrzRFYkA6LQdi_ptSjC1PhyQN404-B53hVsZylcsa8xNBjJ_LRZjk2XG3Rf_98LzURdFOaqfJUaR3FfJvk36B5ngkWx31UY-EgwjoX5Dbz0s4k6x4x3v3g"},"__pay_stripe_public_key":"pk_live_2GndomDfiklqpSNQn8FrGuwZSMIMzha7DkLJqlYe7IR0ihKAlKdiHg68JJc5eVPt68rzAjzAAVXcUwjySHRCsgjQQ00gtRBUFNH","__pay_braintree_env":"production","__pageType":"login"}</textarea>
+
+  <script src="./everypage-b3f204f33fba8ab9477bcbded3c5df4f1d633ddaeb1c4f9618d01eea25c1f0c1.js.download"></script>
+  <script src="./referrer-tracking-771378a1a3150ace80dd.js.download"></script>
+
+
+
+  <script src="./vendor-f24c5275cfc6351a32b5.js.download"></script>
+<script src="./cp-components-05080bf43643585c7694.js.download"></script>
+<script src="./vendor-apollo-471d2422c20901219c31.js.download"></script>
+<script src="./cp-library-4d5d334d79f79f09b3ed.js.download"></script>
+<script src="./cp-shared-3961e9c47337f59545e8.js.download"></script>
+<script src="./cp-hooks-fa9ecfa2f3eba60276f0.js.download"></script>
+<script src="./cp-icons-5979da375233981ed7de.js.download"></script>
+<script src="./vendor-react-43f6d1f69bbf5bcaea58.js.download"></script>
+<script src="./everypage-d80a1c241ed7c14900be.js.download"></script><div id="react-messages"><div data-rht-toaster="" class="Messages-module_container-VMrlM" style="position: fixed; z-index: 9999; inset: 16px; pointer-events: none;"></div></div><div></div>
+
+  
+  <script src="./login-3d032c84c5662e3ee405b3ee4b61f64f3f64662a28c77a2f078fca0c57c63ad3.js.download"></script>
+  <script src="./index-d12494709355250c47e99667e2943c9f7f5b55f121d98d9e8c82ddf7e272f1d0.js.download"></script>
+
+<script id="turnstile-script" src="./api.js.download" async="" defer=""></script>
+
+
+
+
+
+
+
+</body></html>

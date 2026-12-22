@@ -1,0 +1,88 @@
+@layer reset, global, packages.library, packages.components, page, embedTheme, instance;
+@layer page {
+  html {
+    overflow: hidden;
+  }
+  .main-header,
+  .main-sidebar,
+  [data-hide-for-isolated-login-form] {
+    display: none !important;
+  }
+  .login-header {
+    display: none;
+  }
+  .signup-callout {
+    display: none;
+  }
+  body.body-login {
+    --cp-header-height-small: 0;
+    background: var(--cp-color-1);
+  }
+  body.body-login input[type=name],
+  body.body-login input[type=text],
+  body.body-login input[type=email],
+  body.body-login input[type=password],
+  body.body-login input[type=search],
+  body.body-login input[type=url],
+  body.body-login input[type=tel],
+  body.body-login input[type=number],
+  body.body-login textarea {
+    background: var(--cp-color-3);
+    border-color: var(--cp-color-3);
+  }
+  body.body-login input[type=name]:focus,
+  body.body-login input[type=text]:focus,
+  body.body-login input[type=email]:focus,
+  body.body-login input[type=password]:focus,
+  body.body-login input[type=search]:focus,
+  body.body-login input[type=url]:focus,
+  body.body-login input[type=tel]:focus,
+  body.body-login input[type=number]:focus,
+  body.body-login textarea:focus {
+    border-color: var(--cp-color-9);
+  }
+  body.body-login .top-label-form label {
+    color: var(--cp-color-13);
+    font-weight: bold;
+  }
+  body.body-login .forgot-password-form.top-label-form label {
+    color: var(--cp-color-1);
+  }
+  body.body-login #forgot-password-link {
+    color: var(--cp-color-link-on-white);
+  }
+  body.body-login #forgot-password-link:hover, body.body-login #forgot-password-link:focus {
+    color: var(--cp-color-blue);
+  }
+  body.body-login .login-wrap {
+    padding: 0;
+  }
+  body.body-login .login-social-buttons {
+    display: none;
+  }
+  body.body-login .login-social-buttons > a::after {
+    content: " (or Sign Up)";
+  }
+  .flex-grid {
+    display: block;
+  }
+  .login-divider {
+    display: none;
+  }
+  .login-half.right,
+  .login-half.left {
+    width: 100%;
+    padding: 0;
+  }
+  .login-half.left {
+    margin: 0 0 2rem 0;
+  }
+  #page-layout {
+    display: block;
+  }
+  #main {
+    -webkit-padding-before: 0;
+            padding-block-start: 0;
+    grid-area: 1/1/-1/-1;
+  }
+}
